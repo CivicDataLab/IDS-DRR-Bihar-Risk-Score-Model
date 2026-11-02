@@ -204,6 +204,14 @@ else:
 
 
 indicators = ['total-tender-awarded-value', 
+
+    'total-tender-awarded-value-fy-cumsum',
+    'sdrf-tenders-awarded-value-fy-cumsum',
+    'sdrf-sanctions-awarded-value-fy-cumsum',
+    'restoration-measures-tenders-awarded-value-fy-cumsum',
+    'relief-and-mitigation-sanction-value-fy-cumsum',
+    'others-tenders-awarded-value-fy-cumsum',
+
     #'repair-and-restoration-tenders-awarded-value',
     #'lwss-tenders-awarded-value', 
     #'ndrf-tenders-awarded-value', 
@@ -291,7 +299,15 @@ indicators = ['total-tender-awarded-value',
 aggregation_rules = {
     # Sum columns
     'total-tender-awarded-value': 'sum', 
+
+    # The platform's map and table views plot the FY cumulative government
+    # response indicators, so the district rows need all of them.
     'total-tender-awarded-value-fy-cumsum': 'sum', 
+    'sdrf-tenders-awarded-value-fy-cumsum': 'sum',
+    'sdrf-sanctions-awarded-value-fy-cumsum': 'sum',
+    'restoration-measures-tenders-awarded-value-fy-cumsum': 'sum',
+    'relief-and-mitigation-sanction-value-fy-cumsum': 'sum',
+    'others-tenders-awarded-value-fy-cumsum': 'sum',
     
     #'repair-and-restoration-tenders-awarded-value': 'sum',
     #'lwss-tenders-awarded-value': 'sum', 
